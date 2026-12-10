@@ -1,0 +1,27 @@
+<?php
+// LAB 1 — Gaya prosedural vs OOP
+
+// 1) Versi prosedural
+$buku = [
+    [
+        'judul' => 'Laskar Pelangi',
+        'penulis' => 'Andrea Hirata',
+        'tahun' => 2005
+    ],
+    [
+        'judul' => 'Bumi',
+        'penulis' => 'Tere Liye',
+        'tahun' => 2014
+    ],
+    [
+        'judul' => 'Negeri 5 Menara',
+        'penulis' => 'Ahmad Fuadi',
+        'tahun' => 2009
+    ]
+];
+
+echo "=== VERSI PROSEDURAL ===\n";
+
+foreach ($buku as $b) {
+    echo "{$b['judul']} - {$b['penulis']} ({$b['tahun']})\n";
+}
